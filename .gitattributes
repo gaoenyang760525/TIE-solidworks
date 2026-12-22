@@ -1,0 +1,11 @@
+* -text
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.SLDASM binary
+*.SLDPRT binary
+*.STEP binary
+*.3mf binary
+*.stl binary
+*.png binary
+*.pdf binary
