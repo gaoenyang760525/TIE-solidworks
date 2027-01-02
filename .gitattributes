@@ -9,3 +9,10 @@
 *.stl binary
 *.png binary
 *.pdf binary
+*.dwg binary
+*.dxf -text
+*.stp -text
+*.csv -text
+*.html -text
+**/README.md -text
+/README.md text eol=lf

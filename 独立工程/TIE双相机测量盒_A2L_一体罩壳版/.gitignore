@@ -1,0 +1,16 @@
+# SOLIDWORKS 临时锁文件及本地备份
+~$*
+*.swar
+*.swarbak
+*.swp.bak
+*.bak
+*.tmp
+
+# 系统生成的文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 机器专用的打印指令
+*.gcode
+*.gcode.3mf
